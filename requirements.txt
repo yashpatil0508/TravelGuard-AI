@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+streamlit
+plotly
+joblib
+langgraph
+langchain
+python-dotenv
+sqlalchemy
+pytesseract
+pillow

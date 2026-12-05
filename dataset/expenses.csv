@@ -1,0 +1,421 @@
+expense_id,trip_id,destination,day_of_trip,description,category,amount,payment_mode,is_anomaly
+EXP_0001,TRIP_0230,Manali,8,Hostel dorm bed per night,Hotel,850.0,Card,0
+EXP_0002,TRIP_0289,Rishikesh,2,Breakfast at beach shack,Food,1790.0,UPI,1
+EXP_0003,TRIP_0042,Jaipur,6,Beachwear and sunglasses,Shopping,1290.0,Card,0
+EXP_0004,TRIP_0318,Manali,5,Flight boarding and baggage,Transport,5010.0,Card,0
+EXP_0005,TRIP_0197,Udaipur,3,Coffee and bakery cafe,Food,180.0,UPI,0
+EXP_0006,TRIP_0077,Kerala,2,Buffet dinner at hotel,Food,4860.0,UPI,1
+EXP_0007,TRIP_0109,Udaipur,1,Luxury villa night tariff,Hotel,6140.0,UPI,0
+EXP_0008,TRIP_0318,Bengaluru,5,Local spices and tea packets,Shopping,1040.0,UPI,0
+EXP_0009,TRIP_0245,Jaipur,4,Souvenir handicrafts and magnets,Shopping,800.0,Card,0
+EXP_0010,TRIP_0099,Dubai,9,Clothing and footwear market,Shopping,2370.0,Card,0
+EXP_0011,TRIP_0210,Andaman,8,Seafood dinner at restaurant,Food,640.0,Card,0
+EXP_0012,TRIP_0032,Bangkok,1,Guided city walking tour,Activities,780.0,UPI,0
+EXP_0013,TRIP_0126,Jaipur,3,Fresh juice and ice cream,Food,170.0,Cash,0
+EXP_0014,TRIP_0105,Delhi,3,Hotel early check-in fee,Hotel,950.0,Card,0
+EXP_0015,TRIP_0113,Delhi,8,Buffet dinner at hotel,Food,1610.0,UPI,0
+EXP_0016,TRIP_0252,Manali,2,Scuba diving and water sports,Activities,4410.0,Card,0
+EXP_0017,TRIP_0262,Manali,9,Seafood dinner at restaurant,Food,1300.0,UPI,0
+EXP_0018,TRIP_0231,Jaipur,8,Auto rickshaw local ride,Transport,90.0,UPI,0
+EXP_0019,TRIP_0083,Mumbai,9,Auto rickshaw local ride,Transport,230.0,Cash,0
+EXP_0020,TRIP_0104,Delhi,4,Seafood dinner at restaurant,Food,1310.0,UPI,0
+EXP_0021,TRIP_0320,Kerala,5,Buffet dinner at hotel,Food,1460.0,Cash,0
+EXP_0022,TRIP_0037,Mumbai,3,Fresh juice and ice cream,Food,270.0,UPI,0
+EXP_0023,TRIP_0134,Bangkok,3,Hotel early check-in fee,Hotel,670.0,Card,0
+EXP_0024,TRIP_0013,Udaipur,6,Lunch thali at local dhaba,Food,440.0,UPI,0
+EXP_0025,TRIP_0240,Bangkok,3,Spa and Ayurvedic massage,Activities,2950.0,UPI,0
+EXP_0026,TRIP_0095,Rishikesh,3,Train ticket booking IRCTC,Transport,710.0,UPI,0
+EXP_0027,TRIP_0084,Jaipur,4,Lunch thali at local dhaba,Food,430.0,Card,0
+EXP_0028,TRIP_0122,Kerala,5,Souvenir handicrafts and magnets,Shopping,630.0,Cash,0
+EXP_0029,TRIP_0019,Rishikesh,9,Beachwear and sunglasses,Shopping,870.0,UPI,0
+EXP_0030,TRIP_0180,Goa,5,Coffee and bakery cafe,Food,220.0,Card,0
+EXP_0031,TRIP_0202,Udaipur,8,Sunset boat cruise ticket,Activities,1660.0,Cash,0
+EXP_0032,TRIP_0178,Bengaluru,6,Breakfast at beach shack,Food,340.0,UPI,0
+EXP_0033,TRIP_0109,Andaman,1,Fresh juice and ice cream,Food,220.0,Cash,0
+EXP_0034,TRIP_0064,Manali,7,Souvenir handicrafts and magnets,Shopping,440.0,Card,0
+EXP_0035,TRIP_0096,Udaipur,1,Homestay accommodation charge,Hotel,1270.0,UPI,0
+EXP_0036,TRIP_0304,Jaipur,5,Sunscreen and travel toiletries,Shopping,540.0,UPI,0
+EXP_0037,TRIP_0167,Udaipur,9,Hotel early check-in fee,Hotel,890.0,Cash,0
+EXP_0038,TRIP_0124,Manali,3,Street food and snacks,Food,150.0,UPI,0
+EXP_0039,TRIP_0159,Goa,4,Sunscreen and travel toiletries,Shopping,2070.0,UPI,1
+EXP_0040,TRIP_0316,Manali,6,Street food and snacks,Food,150.0,UPI,0
+EXP_0041,TRIP_0121,Andaman,4,Scooter rental for the day,Transport,640.0,Card,0
+EXP_0042,TRIP_0119,Kerala,2,Paragliding adventure session,Activities,3250.0,UPI,0
+EXP_0043,TRIP_0093,Dubai,8,Sunscreen and travel toiletries,Shopping,530.0,Card,0
+EXP_0044,TRIP_0008,Andaman,3,Street food and snacks,Food,110.0,Card,0
+EXP_0045,TRIP_0255,Bangkok,9,Hostel dorm bed per night,Hotel,870.0,UPI,0
+EXP_0046,TRIP_0017,Manali,6,Sunscreen and travel toiletries,Shopping,410.0,Card,0
+EXP_0047,TRIP_0134,Kerala,5,Buffet dinner at hotel,Food,1340.0,UPI,0
+EXP_0048,TRIP_0081,Bengaluru,8,Hotel early check-in fee,Hotel,830.0,Card,0
+EXP_0049,TRIP_0223,Delhi,2,Coffee and bakery cafe,Food,430.0,UPI,0
+EXP_0050,TRIP_0244,Manali,1,Street food and snacks,Food,1850.0,Card,1
+EXP_0051,TRIP_0115,Jaipur,9,Sunscreen and travel toiletries,Shopping,200.0,UPI,0
+EXP_0052,TRIP_0040,Jaipur,8,Coffee and bakery cafe,Food,350.0,Card,0
+EXP_0053,TRIP_0258,Andaman,3,Guided city walking tour,Activities,750.0,UPI,0
+EXP_0054,TRIP_0219,Jaipur,5,Sunset boat cruise ticket,Activities,2160.0,UPI,0
+EXP_0055,TRIP_0076,Bangkok,9,Street food and snacks,Food,230.0,UPI,0
+EXP_0056,TRIP_0245,Dubai,7,Buffet dinner at hotel,Food,980.0,UPI,0
+EXP_0057,TRIP_0203,Bangkok,7,Metro card recharge and bus fare,Transport,330.0,Card,0
+EXP_0058,TRIP_0224,Jaipur,6,Luxury villa night tariff,Hotel,9280.0,UPI,0
+EXP_0059,TRIP_0320,Andaman,5,Beachwear and sunglasses,Shopping,580.0,UPI,0
+EXP_0060,TRIP_0016,Bengaluru,6,Uber cab to airport,Transport,750.0,Card,0
+EXP_0061,TRIP_0206,Dubai,5,Souvenir handicrafts and magnets,Shopping,760.0,Card,0
+EXP_0062,TRIP_0088,Rishikesh,7,Breakfast at beach shack,Food,460.0,UPI,0
+EXP_0063,TRIP_0071,Mumbai,6,Scooter rental for the day,Transport,610.0,Card,0
+EXP_0064,TRIP_0143,Mumbai,5,Hotel early check-in fee,Hotel,1280.0,UPI,0
+EXP_0065,TRIP_0046,Dubai,9,Buffet dinner at hotel,Food,1110.0,Card,0
+EXP_0066,TRIP_0034,Bangkok,4,Fresh juice and ice cream,Food,150.0,Card,0
+EXP_0067,TRIP_0036,Jaipur,4,Local spices and tea packets,Shopping,790.0,UPI,0
+EXP_0068,TRIP_0283,Udaipur,2,Spa and Ayurvedic massage,Activities,2240.0,Card,0
+EXP_0069,TRIP_0011,Delhi,8,Hostel dorm bed per night,Hotel,990.0,UPI,0
+EXP_0070,TRIP_0301,Bengaluru,6,Lunch thali at local dhaba,Food,530.0,UPI,0
+EXP_0071,TRIP_0039,Kerala,8,Luxury villa night tariff,Hotel,4980.0,UPI,0
+EXP_0072,TRIP_0176,Mumbai,6,Fresh juice and ice cream,Food,130.0,UPI,0
+EXP_0073,TRIP_0292,Goa,9,Auto rickshaw local ride,Transport,110.0,Card,0
+EXP_0074,TRIP_0199,Rishikesh,1,Train ticket booking IRCTC,Transport,1750.0,Cash,0
+EXP_0075,TRIP_0251,Kerala,5,Scooter rental for the day,Transport,2220.0,UPI,1
+EXP_0076,TRIP_0080,Goa,9,Hotel early check-in fee,Hotel,970.0,UPI,0
+EXP_0077,TRIP_0095,Manali,6,Luxury villa night tariff,Hotel,7220.0,Cash,0
+EXP_0078,TRIP_0222,Kerala,5,Coffee and bakery cafe,Food,190.0,UPI,0
+EXP_0079,TRIP_0218,Andaman,6,Flight boarding and baggage,Transport,7160.0,UPI,0
+EXP_0080,TRIP_0032,Mumbai,1,Buffet dinner at hotel,Food,1730.0,Card,0
+EXP_0081,TRIP_0265,Kerala,7,Local spices and tea packets,Shopping,740.0,Cash,0
+EXP_0082,TRIP_0297,Mumbai,1,Breakfast at beach shack,Food,260.0,UPI,0
+EXP_0083,TRIP_0143,Jaipur,5,Lunch thali at local dhaba,Food,330.0,UPI,0
+EXP_0084,TRIP_0286,Bengaluru,3,Clothing and footwear market,Shopping,1840.0,Cash,0
+EXP_0085,TRIP_0131,Delhi,4,Street food and snacks,Food,340.0,Card,0
+EXP_0086,TRIP_0242,Delhi,6,Hotel early check-in fee,Hotel,530.0,UPI,0
+EXP_0087,TRIP_0113,Rishikesh,5,Uber cab to airport,Transport,1110.0,Card,0
+EXP_0088,TRIP_0159,Rishikesh,8,Breakfast at beach shack,Food,330.0,Cash,0
+EXP_0089,TRIP_0308,Bangkok,6,Spa and Ayurvedic massage,Activities,1660.0,UPI,0
+EXP_0090,TRIP_0110,Dubai,1,Auto rickshaw local ride,Transport,140.0,UPI,0
+EXP_0091,TRIP_0202,Jaipur,5,Sunset boat cruise ticket,Activities,1530.0,UPI,0
+EXP_0092,TRIP_0064,Dubai,6,Beachwear and sunglasses,Shopping,1190.0,Cash,0
+EXP_0093,TRIP_0283,Goa,6,Buffet dinner at hotel,Food,1830.0,Card,0
+EXP_0094,TRIP_0135,Goa,5,Museum and fort entry ticket,Activities,520.0,Cash,0
+EXP_0095,TRIP_0181,Kerala,8,Boutique hotel stay,Hotel,2090.0,UPI,0
+EXP_0096,TRIP_0079,Mumbai,9,Homestay accommodation charge,Hotel,2080.0,UPI,0
+EXP_0097,TRIP_0150,Kerala,4,Auto rickshaw local ride,Transport,220.0,UPI,0
+EXP_0098,TRIP_0161,Andaman,7,Scooter rental for the day,Transport,520.0,UPI,0
+EXP_0099,TRIP_0274,Udaipur,3,Local spices and tea packets,Shopping,420.0,Card,0
+EXP_0100,TRIP_0215,Manali,9,Buffet dinner at hotel,Food,1190.0,UPI,0
+EXP_0101,TRIP_0316,Bengaluru,8,Museum and fort entry ticket,Activities,540.0,UPI,0
+EXP_0102,TRIP_0279,Goa,4,Luxury villa night tariff,Hotel,7940.0,Card,0
+EXP_0103,TRIP_0150,Mumbai,2,Uber cab to airport,Transport,1120.0,Card,0
+EXP_0104,TRIP_0080,Goa,8,Scuba diving and water sports,Activities,2470.0,UPI,0
+EXP_0105,TRIP_0318,Rishikesh,5,Train ticket booking IRCTC,Transport,620.0,Card,0
+EXP_0106,TRIP_0132,Bangkok,8,Hotel early check-in fee,Hotel,650.0,UPI,0
+EXP_0107,TRIP_0286,Jaipur,5,Homestay accommodation charge,Hotel,1200.0,UPI,0
+EXP_0108,TRIP_0148,Kerala,7,Lunch thali at local dhaba,Food,280.0,Card,0
+EXP_0109,TRIP_0271,Bangkok,4,Street food and snacks,Food,140.0,Card,0
+EXP_0110,TRIP_0060,Goa,7,Buffet dinner at hotel,Food,5820.0,Card,1
+EXP_0111,TRIP_0283,Rishikesh,7,Coffee and bakery cafe,Food,420.0,Card,0
+EXP_0112,TRIP_0209,Udaipur,3,Train ticket booking IRCTC,Transport,2250.0,UPI,0
+EXP_0113,TRIP_0143,Bengaluru,9,Sunset boat cruise ticket,Activities,1750.0,UPI,0
+EXP_0114,TRIP_0284,Udaipur,4,Beachwear and sunglasses,Shopping,450.0,Card,0
+EXP_0115,TRIP_0084,Bengaluru,1,Uber cab to airport,Transport,550.0,Card,0
+EXP_0116,TRIP_0070,Andaman,5,Hostel dorm bed per night,Hotel,1000.0,Cash,0
+EXP_0117,TRIP_0268,Jaipur,9,Homestay accommodation charge,Hotel,1340.0,Card,0
+EXP_0118,TRIP_0201,Bengaluru,7,Train ticket booking IRCTC,Transport,1240.0,Cash,0
+EXP_0119,TRIP_0020,Kerala,3,Homestay accommodation charge,Hotel,2270.0,UPI,0
+EXP_0120,TRIP_0059,Jaipur,7,Clothing and footwear market,Shopping,5140.0,UPI,1
+EXP_0121,TRIP_0179,Kerala,4,Coffee and bakery cafe,Food,260.0,Cash,0
+EXP_0122,TRIP_0218,Dubai,9,Lunch thali at local dhaba,Food,240.0,Card,0
+EXP_0123,TRIP_0071,Manali,2,Hostel dorm bed per night,Hotel,1080.0,UPI,0
+EXP_0124,TRIP_0265,Dubai,6,Hostel dorm bed per night,Hotel,990.0,UPI,0
+EXP_0125,TRIP_0015,Rishikesh,4,Homestay accommodation charge,Hotel,2620.0,UPI,0
+EXP_0126,TRIP_0189,Goa,7,Street food and snacks,Food,160.0,UPI,0
+EXP_0127,TRIP_0139,Rishikesh,7,Hostel dorm bed per night,Hotel,1080.0,Cash,0
+EXP_0128,TRIP_0139,Dubai,4,Fuel refill for rented bike,Transport,460.0,Card,0
+EXP_0129,TRIP_0034,Bangkok,4,Homestay accommodation charge,Hotel,1950.0,Card,0
+EXP_0130,TRIP_0012,Goa,1,Museum and fort entry ticket,Activities,430.0,UPI,0
+EXP_0131,TRIP_0070,Kerala,5,Fresh juice and ice cream,Food,140.0,UPI,0
+EXP_0132,TRIP_0030,Delhi,5,Seafood dinner at restaurant,Food,1260.0,UPI,0
+EXP_0133,TRIP_0302,Jaipur,2,Coffee and bakery cafe,Food,210.0,Cash,0
+EXP_0134,TRIP_0196,Mumbai,9,Flight boarding and baggage,Transport,8430.0,UPI,0
+EXP_0135,TRIP_0135,Kerala,2,Train ticket booking IRCTC,Transport,1290.0,Cash,0
+EXP_0136,TRIP_0208,Mumbai,6,Hotel early check-in fee,Hotel,7920.0,Card,1
+EXP_0137,TRIP_0171,Kerala,2,Coffee and bakery cafe,Food,380.0,UPI,0
+EXP_0138,TRIP_0012,Rishikesh,1,Spa and Ayurvedic massage,Activities,2620.0,UPI,0
+EXP_0139,TRIP_0020,Mumbai,6,Flight boarding and baggage,Transport,6330.0,UPI,0
+EXP_0140,TRIP_0191,Andaman,8,Train ticket booking IRCTC,Transport,970.0,Card,0
+EXP_0141,TRIP_0103,Udaipur,1,Hotel early check-in fee,Hotel,580.0,Cash,0
+EXP_0142,TRIP_0261,Andaman,4,Breakfast at beach shack,Food,320.0,UPI,0
+EXP_0143,TRIP_0307,Manali,7,Souvenir handicrafts and magnets,Shopping,820.0,UPI,0
+EXP_0144,TRIP_0166,Rishikesh,1,Paragliding adventure session,Activities,2740.0,UPI,0
+EXP_0145,TRIP_0256,Andaman,6,Scuba diving and water sports,Activities,4420.0,UPI,0
+EXP_0146,TRIP_0103,Dubai,2,Auto rickshaw local ride,Transport,140.0,UPI,0
+EXP_0147,TRIP_0042,Mumbai,8,Scooter rental for the day,Transport,680.0,Card,0
+EXP_0148,TRIP_0230,Bengaluru,3,Scooter rental for the day,Transport,660.0,UPI,0
+EXP_0149,TRIP_0022,Dubai,5,Scooter rental for the day,Transport,430.0,UPI,0
+EXP_0150,TRIP_0254,Bangkok,5,Flight boarding and baggage,Transport,7560.0,Card,0
+EXP_0151,TRIP_0210,Bengaluru,1,Hotel early check-in fee,Hotel,690.0,Card,0
+EXP_0152,TRIP_0079,Mumbai,7,Train ticket booking IRCTC,Transport,1940.0,Card,0
+EXP_0153,TRIP_0026,Kerala,9,Street food and snacks,Food,290.0,Card,0
+EXP_0154,TRIP_0090,Jaipur,1,Train ticket booking IRCTC,Transport,1880.0,UPI,0
+EXP_0155,TRIP_0126,Manali,6,Street food and snacks,Food,290.0,UPI,0
+EXP_0156,TRIP_0086,Udaipur,4,Street food and snacks,Food,310.0,Card,0
+EXP_0157,TRIP_0082,Manali,7,Street food and snacks,Food,160.0,Card,0
+EXP_0158,TRIP_0059,Jaipur,9,Street food and snacks,Food,260.0,Card,0
+EXP_0159,TRIP_0240,Kerala,6,Boutique hotel stay,Hotel,4430.0,Cash,0
+EXP_0160,TRIP_0284,Goa,8,Seafood dinner at restaurant,Food,720.0,Card,0
+EXP_0161,TRIP_0198,Rishikesh,3,Boutique hotel stay,Hotel,2210.0,Card,0
+EXP_0162,TRIP_0079,Goa,5,Beach resort room booking,Hotel,6030.0,UPI,0
+EXP_0163,TRIP_0235,Goa,8,Seafood dinner at restaurant,Food,6730.0,Card,1
+EXP_0164,TRIP_0291,Manali,6,Scuba diving and water sports,Activities,2710.0,UPI,0
+EXP_0165,TRIP_0037,Bengaluru,7,Seafood dinner at restaurant,Food,1390.0,UPI,0
+EXP_0166,TRIP_0146,Mumbai,8,Coffee and bakery cafe,Food,340.0,Cash,0
+EXP_0167,TRIP_0309,Kerala,4,Guided city walking tour,Activities,3330.0,UPI,1
+EXP_0168,TRIP_0306,Andaman,7,Fresh juice and ice cream,Food,130.0,Card,0
+EXP_0169,TRIP_0107,Goa,9,Flight boarding and baggage,Transport,6630.0,UPI,0
+EXP_0170,TRIP_0228,Delhi,6,Street food and snacks,Food,260.0,UPI,0
+EXP_0171,TRIP_0087,Dubai,3,Metro card recharge and bus fare,Transport,180.0,UPI,0
+EXP_0172,TRIP_0061,Kerala,2,Beach resort room booking,Hotel,3270.0,Card,0
+EXP_0173,TRIP_0137,Andaman,1,Scuba diving and water sports,Activities,4230.0,Card,0
+EXP_0174,TRIP_0270,Goa,4,Local spices and tea packets,Shopping,350.0,UPI,0
+EXP_0175,TRIP_0319,Mumbai,6,Coffee and bakery cafe,Food,200.0,Card,0
+EXP_0176,TRIP_0275,Kerala,4,Scooter rental for the day,Transport,2000.0,UPI,1
+EXP_0177,TRIP_0107,Delhi,3,Coffee and bakery cafe,Food,1150.0,Cash,1
+EXP_0178,TRIP_0046,Goa,7,Spa and Ayurvedic massage,Activities,2630.0,UPI,0
+EXP_0179,TRIP_0025,Udaipur,7,Coffee and bakery cafe,Food,360.0,Card,0
+EXP_0180,TRIP_0217,Andaman,4,Guided city walking tour,Activities,540.0,UPI,0
+EXP_0181,TRIP_0300,Bengaluru,2,Flight boarding and baggage,Transport,4560.0,UPI,0
+EXP_0182,TRIP_0233,Rishikesh,3,Fresh juice and ice cream,Food,250.0,UPI,0
+EXP_0183,TRIP_0178,Bengaluru,4,Seafood dinner at restaurant,Food,1440.0,Card,0
+EXP_0184,TRIP_0050,Kerala,9,Coffee and bakery cafe,Food,460.0,Cash,0
+EXP_0185,TRIP_0298,Jaipur,1,Train ticket booking IRCTC,Transport,4560.0,UPI,1
+EXP_0186,TRIP_0225,Andaman,2,Hostel dorm bed per night,Hotel,1060.0,Card,0
+EXP_0187,TRIP_0005,Bangkok,3,Homestay accommodation charge,Hotel,1710.0,Card,0
+EXP_0188,TRIP_0223,Dubai,7,Beachwear and sunglasses,Shopping,550.0,UPI,0
+EXP_0189,TRIP_0155,Manali,5,Auto rickshaw local ride,Transport,180.0,UPI,0
+EXP_0190,TRIP_0043,Jaipur,4,Breakfast at beach shack,Food,630.0,UPI,0
+EXP_0191,TRIP_0181,Manali,2,Spa and Ayurvedic massage,Activities,3040.0,Card,0
+EXP_0192,TRIP_0257,Manali,9,Hostel dorm bed per night,Hotel,1120.0,Card,0
+EXP_0193,TRIP_0157,Manali,1,Fresh juice and ice cream,Food,100.0,UPI,0
+EXP_0194,TRIP_0014,Kerala,1,Scooter rental for the day,Transport,380.0,UPI,0
+EXP_0195,TRIP_0073,Mumbai,9,Beach resort room booking,Hotel,3260.0,UPI,0
+EXP_0196,TRIP_0191,Rishikesh,7,Museum and fort entry ticket,Activities,440.0,Card,0
+EXP_0197,TRIP_0171,Udaipur,6,Boutique hotel stay,Hotel,2670.0,UPI,0
+EXP_0198,TRIP_0031,Goa,6,Breakfast at beach shack,Food,330.0,UPI,0
+EXP_0199,TRIP_0139,Andaman,6,Breakfast at beach shack,Food,390.0,UPI,0
+EXP_0200,TRIP_0310,Bangkok,5,Beach resort room booking,Hotel,5530.0,UPI,0
+EXP_0201,TRIP_0103,Manali,7,Guided city walking tour,Activities,760.0,UPI,0
+EXP_0202,TRIP_0009,Manali,9,Seafood dinner at restaurant,Food,1320.0,Cash,0
+EXP_0203,TRIP_0198,Jaipur,7,Metro card recharge and bus fare,Transport,190.0,UPI,0
+EXP_0204,TRIP_0100,Bengaluru,7,Buffet dinner at hotel,Food,870.0,Card,0
+EXP_0205,TRIP_0271,Bangkok,5,Scooter rental for the day,Transport,490.0,UPI,0
+EXP_0206,TRIP_0088,Delhi,4,Guided city walking tour,Activities,530.0,UPI,0
+EXP_0207,TRIP_0283,Jaipur,4,Train ticket booking IRCTC,Transport,1130.0,Card,0
+EXP_0208,TRIP_0034,Bengaluru,8,Seafood dinner at restaurant,Food,1200.0,Card,0
+EXP_0209,TRIP_0126,Bangkok,1,Beachwear and sunglasses,Shopping,440.0,UPI,0
+EXP_0210,TRIP_0115,Rishikesh,7,Hostel dorm bed per night,Hotel,910.0,Card,0
+EXP_0211,TRIP_0111,Manali,3,Hostel dorm bed per night,Hotel,930.0,UPI,0
+EXP_0212,TRIP_0208,Goa,9,Auto rickshaw local ride,Transport,110.0,UPI,0
+EXP_0213,TRIP_0053,Udaipur,1,Scuba diving and water sports,Activities,3170.0,Cash,0
+EXP_0214,TRIP_0306,Delhi,9,Hostel dorm bed per night,Hotel,740.0,Card,0
+EXP_0215,TRIP_0220,Rishikesh,4,Coffee and bakery cafe,Food,340.0,UPI,0
+EXP_0216,TRIP_0224,Bangkok,9,Street food and snacks,Food,1790.0,UPI,1
+EXP_0217,TRIP_0222,Rishikesh,8,Breakfast at beach shack,Food,510.0,Card,0
+EXP_0218,TRIP_0281,Mumbai,3,Scuba diving and water sports,Activities,3990.0,Card,0
+EXP_0219,TRIP_0211,Rishikesh,1,Buffet dinner at hotel,Food,1030.0,UPI,0
+EXP_0220,TRIP_0199,Kerala,8,Coffee and bakery cafe,Food,2340.0,UPI,1
+EXP_0221,TRIP_0129,Andaman,1,Uber cab to airport,Transport,570.0,Cash,0
+EXP_0222,TRIP_0263,Bangkok,9,Guided city walking tour,Activities,1060.0,UPI,0
+EXP_0223,TRIP_0180,Delhi,1,Seafood dinner at restaurant,Food,990.0,Card,0
+EXP_0224,TRIP_0061,Manali,8,Buffet dinner at hotel,Food,900.0,UPI,0
+EXP_0225,TRIP_0243,Goa,7,Flight boarding and baggage,Transport,4940.0,Card,0
+EXP_0226,TRIP_0012,Kerala,9,Breakfast at beach shack,Food,650.0,Cash,0
+EXP_0227,TRIP_0254,Mumbai,1,Breakfast at beach shack,Food,430.0,UPI,0
+EXP_0228,TRIP_0254,Delhi,3,Souvenir handicrafts and magnets,Shopping,650.0,Cash,0
+EXP_0229,TRIP_0144,Mumbai,5,Homestay accommodation charge,Hotel,2190.0,UPI,0
+EXP_0230,TRIP_0291,Kerala,4,Local spices and tea packets,Shopping,1050.0,Card,0
+EXP_0231,TRIP_0181,Jaipur,7,Sunscreen and travel toiletries,Shopping,510.0,Card,0
+EXP_0232,TRIP_0160,Rishikesh,6,Lunch thali at local dhaba,Food,2290.0,UPI,1
+EXP_0233,TRIP_0230,Mumbai,8,Beachwear and sunglasses,Shopping,1230.0,UPI,0
+EXP_0234,TRIP_0001,Goa,6,Auto rickshaw local ride,Transport,220.0,UPI,0
+EXP_0235,TRIP_0219,Udaipur,7,Clothing and footwear market,Shopping,1130.0,Cash,0
+EXP_0236,TRIP_0295,Bangkok,2,Guided city walking tour,Activities,1260.0,Card,0
+EXP_0237,TRIP_0167,Udaipur,4,Local spices and tea packets,Shopping,990.0,Card,0
+EXP_0238,TRIP_0035,Dubai,5,Hotel early check-in fee,Hotel,640.0,UPI,0
+EXP_0239,TRIP_0152,Kerala,8,Breakfast at beach shack,Food,320.0,UPI,0
+EXP_0240,TRIP_0050,Andaman,5,Metro card recharge and bus fare,Transport,190.0,Cash,0
+EXP_0241,TRIP_0106,Dubai,9,Breakfast at beach shack,Food,440.0,UPI,0
+EXP_0242,TRIP_0277,Manali,5,Guided city walking tour,Activities,1050.0,UPI,0
+EXP_0243,TRIP_0160,Delhi,5,Sunscreen and travel toiletries,Shopping,620.0,Card,0
+EXP_0244,TRIP_0290,Kerala,8,Uber cab to airport,Transport,590.0,Cash,0
+EXP_0245,TRIP_0268,Dubai,2,Homestay accommodation charge,Hotel,1750.0,UPI,0
+EXP_0246,TRIP_0104,Delhi,3,Hostel dorm bed per night,Hotel,800.0,Card,0
+EXP_0247,TRIP_0246,Udaipur,7,Breakfast at beach shack,Food,570.0,Cash,0
+EXP_0248,TRIP_0125,Mumbai,3,Sunscreen and travel toiletries,Shopping,420.0,Card,0
+EXP_0249,TRIP_0258,Rishikesh,8,Hostel dorm bed per night,Hotel,3660.0,Cash,1
+EXP_0250,TRIP_0141,Goa,5,Museum and fort entry ticket,Activities,280.0,UPI,0
+EXP_0251,TRIP_0002,Udaipur,2,Paragliding adventure session,Activities,2320.0,UPI,0
+EXP_0252,TRIP_0105,Bangkok,6,Auto rickshaw local ride,Transport,220.0,Card,0
+EXP_0253,TRIP_0052,Rishikesh,6,Boutique hotel stay,Hotel,2670.0,UPI,0
+EXP_0254,TRIP_0268,Bengaluru,8,Beach resort room booking,Hotel,5170.0,Card,0
+EXP_0255,TRIP_0061,Rishikesh,6,Scooter rental for the day,Transport,390.0,UPI,0
+EXP_0256,TRIP_0020,Kerala,8,Auto rickshaw local ride,Transport,260.0,Card,0
+EXP_0257,TRIP_0010,Delhi,1,Lunch thali at local dhaba,Food,490.0,Card,0
+EXP_0258,TRIP_0125,Bengaluru,3,Hostel dorm bed per night,Hotel,710.0,UPI,0
+EXP_0259,TRIP_0066,Rishikesh,2,Homestay accommodation charge,Hotel,1770.0,UPI,0
+EXP_0260,TRIP_0019,Delhi,9,Sunset boat cruise ticket,Activities,1100.0,Card,0
+EXP_0261,TRIP_0135,Dubai,4,Seafood dinner at restaurant,Food,850.0,Card,0
+EXP_0262,TRIP_0196,Dubai,8,Luxury villa night tariff,Hotel,5980.0,Cash,0
+EXP_0263,TRIP_0183,Goa,2,Luxury villa night tariff,Hotel,31020.0,UPI,1
+EXP_0264,TRIP_0060,Mumbai,9,Beach resort room booking,Hotel,2880.0,Card,0
+EXP_0265,TRIP_0013,Bengaluru,5,Hotel early check-in fee,Hotel,1040.0,Card,0
+EXP_0266,TRIP_0096,Andaman,8,Hostel dorm bed per night,Hotel,2550.0,UPI,1
+EXP_0267,TRIP_0219,Udaipur,3,Fuel refill for rented bike,Transport,220.0,Card,0
+EXP_0268,TRIP_0235,Dubai,9,Luxury villa night tariff,Hotel,8840.0,Card,0
+EXP_0269,TRIP_0267,Bengaluru,9,Spa and Ayurvedic massage,Activities,2660.0,UPI,0
+EXP_0270,TRIP_0165,Andaman,8,Train ticket booking IRCTC,Transport,2130.0,Card,0
+EXP_0271,TRIP_0080,Rishikesh,9,Sunset boat cruise ticket,Activities,1790.0,Cash,0
+EXP_0272,TRIP_0186,Jaipur,3,Flight boarding and baggage,Transport,4090.0,Card,0
+EXP_0273,TRIP_0142,Goa,8,Clothing and footwear market,Shopping,1000.0,Card,0
+EXP_0274,TRIP_0230,Bengaluru,3,Breakfast at beach shack,Food,350.0,UPI,0
+EXP_0275,TRIP_0164,Udaipur,5,Buffet dinner at hotel,Food,1460.0,UPI,0
+EXP_0276,TRIP_0090,Manali,9,Seafood dinner at restaurant,Food,1710.0,UPI,0
+EXP_0277,TRIP_0080,Bangkok,5,Street food and snacks,Food,110.0,UPI,0
+EXP_0278,TRIP_0202,Mumbai,7,Auto rickshaw local ride,Transport,290.0,Card,0
+EXP_0279,TRIP_0158,Bengaluru,7,Beachwear and sunglasses,Shopping,1170.0,Cash,0
+EXP_0280,TRIP_0268,Mumbai,5,Coffee and bakery cafe,Food,460.0,Cash,0
+EXP_0281,TRIP_0041,Goa,2,Sunset boat cruise ticket,Activities,1290.0,UPI,0
+EXP_0282,TRIP_0050,Rishikesh,6,Buffet dinner at hotel,Food,1610.0,Card,0
+EXP_0283,TRIP_0088,Goa,3,Beach resort room booking,Hotel,2560.0,UPI,0
+EXP_0284,TRIP_0051,Udaipur,9,Breakfast at beach shack,Food,520.0,Card,0
+EXP_0285,TRIP_0045,Andaman,4,Metro card recharge and bus fare,Transport,270.0,UPI,0
+EXP_0286,TRIP_0090,Udaipur,7,Beach resort room booking,Hotel,5240.0,Card,0
+EXP_0287,TRIP_0010,Kerala,3,Train ticket booking IRCTC,Transport,1900.0,UPI,0
+EXP_0288,TRIP_0200,Bengaluru,4,Sunset boat cruise ticket,Activities,1470.0,UPI,0
+EXP_0289,TRIP_0141,Delhi,3,Breakfast at beach shack,Food,2820.0,Card,1
+EXP_0290,TRIP_0209,Bangkok,5,Train ticket booking IRCTC,Transport,1690.0,Card,0
+EXP_0291,TRIP_0076,Rishikesh,3,Train ticket booking IRCTC,Transport,1110.0,UPI,0
+EXP_0292,TRIP_0194,Manali,4,Boutique hotel stay,Hotel,2390.0,Card,0
+EXP_0293,TRIP_0151,Goa,4,Breakfast at beach shack,Food,260.0,Cash,0
+EXP_0294,TRIP_0181,Andaman,5,Hostel dorm bed per night,Hotel,720.0,UPI,0
+EXP_0295,TRIP_0036,Udaipur,4,Seafood dinner at restaurant,Food,740.0,UPI,0
+EXP_0296,TRIP_0007,Rishikesh,9,Scuba diving and water sports,Activities,2930.0,Card,0
+EXP_0297,TRIP_0312,Manali,8,Hostel dorm bed per night,Hotel,580.0,Cash,0
+EXP_0298,TRIP_0046,Andaman,5,Coffee and bakery cafe,Food,380.0,Cash,0
+EXP_0299,TRIP_0100,Rishikesh,2,Metro card recharge and bus fare,Transport,220.0,UPI,0
+EXP_0300,TRIP_0226,Rishikesh,7,Clothing and footwear market,Shopping,1610.0,Card,0
+EXP_0301,TRIP_0176,Goa,5,Sunset boat cruise ticket,Activities,1950.0,Cash,0
+EXP_0302,TRIP_0127,Dubai,5,Homestay accommodation charge,Hotel,1750.0,Card,0
+EXP_0303,TRIP_0070,Kerala,9,Boutique hotel stay,Hotel,4140.0,UPI,0
+EXP_0304,TRIP_0172,Manali,9,Scooter rental for the day,Transport,640.0,Card,0
+EXP_0305,TRIP_0164,Goa,3,Scooter rental for the day,Transport,360.0,UPI,0
+EXP_0306,TRIP_0160,Dubai,2,Auto rickshaw local ride,Transport,100.0,UPI,0
+EXP_0307,TRIP_0057,Andaman,1,Metro card recharge and bus fare,Transport,360.0,Cash,0
+EXP_0308,TRIP_0137,Bengaluru,7,Breakfast at beach shack,Food,630.0,UPI,0
+EXP_0309,TRIP_0317,Goa,4,Scooter rental for the day,Transport,680.0,UPI,0
+EXP_0310,TRIP_0223,Mumbai,1,Breakfast at beach shack,Food,360.0,UPI,0
+EXP_0311,TRIP_0139,Rishikesh,2,Seafood dinner at restaurant,Food,770.0,Card,0
+EXP_0312,TRIP_0025,Andaman,5,Lunch thali at local dhaba,Food,1040.0,Card,1
+EXP_0313,TRIP_0142,Goa,4,Lunch thali at local dhaba,Food,410.0,UPI,0
+EXP_0314,TRIP_0150,Bangkok,9,Breakfast at beach shack,Food,650.0,UPI,0
+EXP_0315,TRIP_0104,Bangkok,5,Buffet dinner at hotel,Food,4060.0,UPI,1
+EXP_0316,TRIP_0230,Mumbai,3,Lunch thali at local dhaba,Food,340.0,Card,0
+EXP_0317,TRIP_0159,Jaipur,6,Breakfast at beach shack,Food,310.0,UPI,0
+EXP_0318,TRIP_0298,Kerala,5,Seafood dinner at restaurant,Food,650.0,UPI,0
+EXP_0319,TRIP_0029,Dubai,2,Luxury villa night tariff,Hotel,8110.0,UPI,0
+EXP_0320,TRIP_0255,Andaman,6,Paragliding adventure session,Activities,4080.0,UPI,0
+EXP_0321,TRIP_0164,Jaipur,5,Guided city walking tour,Activities,860.0,UPI,0
+EXP_0322,TRIP_0101,Goa,8,Homestay accommodation charge,Hotel,2720.0,UPI,0
+EXP_0323,TRIP_0044,Rishikesh,3,Clothing and footwear market,Shopping,2360.0,UPI,0
+EXP_0324,TRIP_0118,Jaipur,7,Street food and snacks,Food,280.0,Card,0
+EXP_0325,TRIP_0266,Kerala,9,Homestay accommodation charge,Hotel,2730.0,UPI,0
+EXP_0326,TRIP_0310,Delhi,6,Local spices and tea packets,Shopping,860.0,UPI,0
+EXP_0327,TRIP_0091,Bangkok,2,Clothing and footwear market,Shopping,1920.0,UPI,0
+EXP_0328,TRIP_0135,Delhi,6,Flight boarding and baggage,Transport,17920.0,Card,1
+EXP_0329,TRIP_0145,Kerala,7,Fresh juice and ice cream,Food,160.0,UPI,0
+EXP_0330,TRIP_0296,Manali,1,Fuel refill for rented bike,Transport,390.0,UPI,0
+EXP_0331,TRIP_0245,Manali,2,Buffet dinner at hotel,Food,1980.0,UPI,0
+EXP_0332,TRIP_0199,Delhi,3,Scooter rental for the day,Transport,590.0,Card,0
+EXP_0333,TRIP_0098,Dubai,7,Train ticket booking IRCTC,Transport,2230.0,Card,0
+EXP_0334,TRIP_0166,Bangkok,7,Guided city walking tour,Activities,820.0,Card,0
+EXP_0335,TRIP_0086,Dubai,3,Beachwear and sunglasses,Shopping,1050.0,UPI,0
+EXP_0336,TRIP_0256,Delhi,9,Sunset boat cruise ticket,Activities,2040.0,UPI,0
+EXP_0337,TRIP_0154,Udaipur,7,Metro card recharge and bus fare,Transport,340.0,Card,0
+EXP_0338,TRIP_0164,Goa,8,Beach resort room booking,Hotel,20920.0,Card,1
+EXP_0339,TRIP_0125,Rishikesh,5,Clothing and footwear market,Shopping,6880.0,UPI,1
+EXP_0340,TRIP_0221,Dubai,3,Breakfast at beach shack,Food,420.0,Card,0
+EXP_0341,TRIP_0152,Goa,1,Boutique hotel stay,Hotel,19350.0,UPI,1
+EXP_0342,TRIP_0168,Kerala,4,Lunch thali at local dhaba,Food,310.0,Card,0
+EXP_0343,TRIP_0007,Udaipur,5,Lunch thali at local dhaba,Food,350.0,Cash,0
+EXP_0344,TRIP_0319,Manali,6,Auto rickshaw local ride,Transport,140.0,Card,0
+EXP_0345,TRIP_0210,Bengaluru,2,Spa and Ayurvedic massage,Activities,3000.0,Card,0
+EXP_0346,TRIP_0295,Bangkok,2,Boutique hotel stay,Hotel,3980.0,UPI,0
+EXP_0347,TRIP_0026,Udaipur,8,Hostel dorm bed per night,Hotel,1020.0,UPI,0
+EXP_0348,TRIP_0038,Bangkok,1,Fuel refill for rented bike,Transport,510.0,UPI,0
+EXP_0349,TRIP_0034,Bangkok,7,Sunscreen and travel toiletries,Shopping,480.0,UPI,0
+EXP_0350,TRIP_0144,Jaipur,4,Coffee and bakery cafe,Food,240.0,UPI,0
+EXP_0351,TRIP_0182,Mumbai,1,Coffee and bakery cafe,Food,240.0,Cash,0
+EXP_0352,TRIP_0059,Delhi,2,Train ticket booking IRCTC,Transport,630.0,UPI,0
+EXP_0353,TRIP_0194,Mumbai,3,Paragliding adventure session,Activities,2390.0,Cash,0
+EXP_0354,TRIP_0235,Rishikesh,2,Coffee and bakery cafe,Food,410.0,UPI,0
+EXP_0355,TRIP_0172,Dubai,8,Guided city walking tour,Activities,1160.0,UPI,0
+EXP_0356,TRIP_0230,Kerala,1,Train ticket booking IRCTC,Transport,1070.0,UPI,0
+EXP_0357,TRIP_0109,Delhi,5,Beachwear and sunglasses,Shopping,560.0,Card,0
+EXP_0358,TRIP_0010,Dubai,3,Buffet dinner at hotel,Food,1480.0,Cash,0
+EXP_0359,TRIP_0091,Andaman,5,Guided city walking tour,Activities,1320.0,UPI,0
+EXP_0360,TRIP_0254,Delhi,5,Local spices and tea packets,Shopping,910.0,Card,0
+EXP_0361,TRIP_0068,Dubai,8,Scuba diving and water sports,Activities,1910.0,UPI,0
+EXP_0362,TRIP_0003,Bengaluru,2,Fuel refill for rented bike,Transport,320.0,Cash,0
+EXP_0363,TRIP_0292,Bangkok,6,Fresh juice and ice cream,Food,130.0,UPI,0
+EXP_0364,TRIP_0024,Mumbai,4,Seafood dinner at restaurant,Food,1310.0,UPI,0
+EXP_0365,TRIP_0171,Kerala,7,Fuel refill for rented bike,Transport,440.0,Cash,0
+EXP_0366,TRIP_0004,Jaipur,4,Hotel early check-in fee,Hotel,610.0,Cash,0
+EXP_0367,TRIP_0167,Bengaluru,8,Uber cab to airport,Transport,1050.0,UPI,0
+EXP_0368,TRIP_0300,Bengaluru,4,Train ticket booking IRCTC,Transport,2020.0,Card,0
+EXP_0369,TRIP_0198,Bangkok,5,Uber cab to airport,Transport,490.0,UPI,0
+EXP_0370,TRIP_0269,Udaipur,9,Beachwear and sunglasses,Shopping,1410.0,UPI,0
+EXP_0371,TRIP_0269,Bengaluru,5,Beach resort room booking,Hotel,9090.0,Card,1
+EXP_0372,TRIP_0040,Rishikesh,7,Breakfast at beach shack,Food,480.0,Cash,0
+EXP_0373,TRIP_0281,Rishikesh,2,Local spices and tea packets,Shopping,720.0,UPI,0
+EXP_0374,TRIP_0017,Bangkok,9,Flight boarding and baggage,Transport,7930.0,UPI,0
+EXP_0375,TRIP_0238,Dubai,6,Homestay accommodation charge,Hotel,1640.0,Cash,0
+EXP_0376,TRIP_0038,Delhi,2,Local spices and tea packets,Shopping,680.0,UPI,0
+EXP_0377,TRIP_0039,Dubai,6,Fresh juice and ice cream,Food,190.0,UPI,0
+EXP_0378,TRIP_0063,Bengaluru,3,Clothing and footwear market,Shopping,10720.0,UPI,1
+EXP_0379,TRIP_0270,Rishikesh,2,Beach resort room booking,Hotel,6160.0,Card,0
+EXP_0380,TRIP_0065,Jaipur,6,Train ticket booking IRCTC,Transport,1970.0,UPI,0
+EXP_0381,TRIP_0058,Bangkok,8,Homestay accommodation charge,Hotel,2560.0,Card,0
+EXP_0382,TRIP_0007,Bangkok,6,Local spices and tea packets,Shopping,520.0,Cash,0
+EXP_0383,TRIP_0281,Udaipur,1,Boutique hotel stay,Hotel,2240.0,Card,0
+EXP_0384,TRIP_0083,Dubai,1,Lunch thali at local dhaba,Food,480.0,UPI,0
+EXP_0385,TRIP_0098,Jaipur,3,Auto rickshaw local ride,Transport,120.0,Card,0
+EXP_0386,TRIP_0060,Kerala,1,Homestay accommodation charge,Hotel,1450.0,UPI,0
+EXP_0387,TRIP_0267,Goa,6,Paragliding adventure session,Activities,2820.0,Card,0
+EXP_0388,TRIP_0095,Manali,8,Street food and snacks,Food,730.0,Cash,1
+EXP_0389,TRIP_0147,Kerala,5,Fresh juice and ice cream,Food,160.0,UPI,0
+EXP_0390,TRIP_0312,Kerala,5,Local spices and tea packets,Shopping,820.0,UPI,0
+EXP_0391,TRIP_0187,Andaman,4,Lunch thali at local dhaba,Food,230.0,UPI,0
+EXP_0392,TRIP_0311,Udaipur,2,Hostel dorm bed per night,Hotel,660.0,Card,0
+EXP_0393,TRIP_0076,Goa,6,Spa and Ayurvedic massage,Activities,3010.0,UPI,0
+EXP_0394,TRIP_0210,Udaipur,8,Beach resort room booking,Hotel,4650.0,Cash,0
+EXP_0395,TRIP_0204,Mumbai,8,Luxury villa night tariff,Hotel,8450.0,UPI,0
+EXP_0396,TRIP_0036,Dubai,5,Souvenir handicrafts and magnets,Shopping,440.0,Cash,0
+EXP_0397,TRIP_0035,Dubai,5,Paragliding adventure session,Activities,2600.0,UPI,0
+EXP_0398,TRIP_0247,Bengaluru,6,Scuba diving and water sports,Activities,1850.0,UPI,0
+EXP_0399,TRIP_0128,Mumbai,7,Coffee and bakery cafe,Food,300.0,UPI,0
+EXP_0400,TRIP_0166,Udaipur,2,Metro card recharge and bus fare,Transport,360.0,UPI,0
+EXP_0401,TRIP_0096,Andaman,1,Luxury villa night tariff,Hotel,8320.0,UPI,0
+EXP_0402,TRIP_0273,Goa,7,Sunscreen and travel toiletries,Shopping,530.0,Card,0
+EXP_0403,TRIP_0177,Udaipur,6,Fresh juice and ice cream,Food,240.0,UPI,0
+EXP_0404,TRIP_0029,Andaman,2,Uber cab to airport,Transport,950.0,UPI,0
+EXP_0405,TRIP_0010,Manali,4,Seafood dinner at restaurant,Food,1790.0,UPI,0
+EXP_0406,TRIP_0081,Jaipur,1,Museum and fort entry ticket,Activities,480.0,Card,0
+EXP_0407,TRIP_0217,Bangkok,7,Coffee and bakery cafe,Food,260.0,Card,0
+EXP_0408,TRIP_0226,Goa,3,Street food and snacks,Food,350.0,Card,0
+EXP_0409,TRIP_0212,Dubai,6,Coffee and bakery cafe,Food,1950.0,UPI,1
+EXP_0410,TRIP_0053,Bangkok,2,Paragliding adventure session,Activities,2800.0,Card,0
+EXP_0411,TRIP_0157,Udaipur,8,Buffet dinner at hotel,Food,950.0,Card,0
+EXP_0412,TRIP_0216,Delhi,9,Paragliding adventure session,Activities,3690.0,Card,0
+EXP_0413,TRIP_0076,Goa,2,Spa and Ayurvedic massage,Activities,2190.0,UPI,0
+EXP_0414,TRIP_0140,Goa,4,Spa and Ayurvedic massage,Activities,1560.0,Card,0
+EXP_0415,TRIP_0316,Andaman,3,Sunset boat cruise ticket,Activities,1710.0,Cash,0
+EXP_0416,TRIP_0035,Delhi,3,Buffet dinner at hotel,Food,2160.0,Card,0
+EXP_0417,TRIP_0104,Delhi,5,Hotel early check-in fee,Hotel,760.0,UPI,0
+EXP_0418,TRIP_0069,Dubai,9,Scooter rental for the day,Transport,680.0,UPI,0
+EXP_0419,TRIP_0272,Jaipur,3,Scooter rental for the day,Transport,470.0,UPI,0
+EXP_0420,TRIP_0105,Dubai,1,Homestay accommodation charge,Hotel,1690.0,UPI,0
